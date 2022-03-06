@@ -10,10 +10,11 @@ Thinking about a concept was a bit of a problem though, since I never really tho
 
 # Week 2
 
-The second week I did more research towards my concept and tried out a couple of ways to narrow down my [Concept] (https://github.com/bram-ter/blok-tech/wiki/concept), 
-- [Ideageneration] (https://github.com/bram-ter/blok-tech/wiki/ideas), 
-- [Job-stories] (https://github.com/bram-ter/blok-tech/wiki/story), 
-- [Requirement-list] (https://github.com/bram-ter/blok-tech/wiki/requirements). 
+The second week I did more research towards my concept and tried out a couple of ways to narrow down my [Concept](https://github.com/bram-ter/blok-tech/wiki/concept), 
+- [Ideageneration](https://github.com/bram-ter/blok-tech/wiki/ideas)
+- [Job-stories](https://github.com/bram-ter/blok-tech/wiki/story)
+- [Requirement-list](https://github.com/bram-ter/blok-tech/wiki/requirements)
+
 I also took a look at different routes, error handling and serving different files. I got my files up and running and also took a first look at templating engines.
 
 # Week 3
