@@ -31,6 +31,8 @@ I also made a definitive choice for my templating engine, did some first things 
 
 # Week 4
 
+In the fourth week I took a look on how to make mongoDB work, and how to get data out of my database to my project. Getting it to work was a huge hassle, but after asking the teachers for help and looking at it with my fellow students we got it working. 
+
 I also took a look at Gulp since I used it a lot at the time of my internship. I never really wrote the code for my own Gulpfile so I was really excited to try that. In the end I got my gulp working, but I ran into a problem where it seems to not work really well with my Nodemon. I plan to ask a teacher about this since I googled a bit, found a solution but that didn’t seem to work so I don’t know how to fix it.
 
 
