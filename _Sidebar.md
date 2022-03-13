@@ -16,7 +16,7 @@
 * [Progressive Enhancement](https://github.com/bram-ter/blok-tech/wiki/progressive_enhancement)
 
 ## Server-side
-* [Templating engine](https://github.com/bram-ter/blok-tech/wiki/templating)
+* [🧱 Templating engine](https://github.com/bram-ter/blok-tech/wiki/templating)
 * [Database structure](https://github.com/bram-ter/blok-tech/wiki/database)
 
 ## Client-side
