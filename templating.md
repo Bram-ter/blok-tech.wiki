@@ -16,7 +16,9 @@ At my internship I have used templating engines before. Because they had an own 
 **Twig**
 https://twig.symfony.com/ 
 
-> <link rel="icon" href="{{ site.theme.link }}/assets/icons/favicon.ico" type="image/x-icon">
+```
+<link rel="icon" href="{{ site.theme.link }}/assets/icons/favicon.ico" type="image/x-icon">
+```
 
 The code above is written in html + twig and if you look at it, it looks a lot like Handlebars. 
 
