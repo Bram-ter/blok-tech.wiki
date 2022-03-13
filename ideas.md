@@ -1,4 +1,4 @@
-# Ideas
+# 🧠 Ideas
 
 When I started on the project I didn’t really know what I wanted to make yet. I never really thought about making a matching application, and what the functionalities behind it were. So I decided to google around for brainstorming.
 
