@@ -27,3 +27,10 @@ I also made the mifi wireframes for my matching application. I made 4 screens, a
 
 In this week I needed some help. I was stuck with how I was gonna make my concept. My idea for the progressive enhancement was starting to look really complicated, and I really needed to ask Danny about it to give me a better idea on how to make this, and what API’s would be a good fit.
 
+I also made a definitive choice for my templating engine, did some first things with my leaflet map API and worked on my HTML and CSS.
+
+# Week 4
+
+I also took a look at Gulp since I used it a lot at the time of my internship. I never really wrote the code for my own Gulpfile so I was really excited to try that. In the end I got my gulp working, but I ran into a problem where it seems to not work really well with my Nodemon. I plan to ask a teacher about this since I googled a bit, found a solution but that didn’t seem to work so I don’t know how to fix it.
+
+
