@@ -1,4 +1,4 @@
-# Concept
+# 📜 Concept
 
 ![Eerste ideeën](./img/pt-ideeen.jpg)
 
