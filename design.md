@@ -1,4 +1,4 @@
-# Design
+# 🎨 Design
 
 ![Wireframes lofi](./img/pt-wireframes.jpg)
 
