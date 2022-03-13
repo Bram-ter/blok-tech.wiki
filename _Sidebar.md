@@ -1,5 +1,5 @@
 ## Concept
-* [Ideageneration](https://github.com/bram-ter/blok-tech/wiki/ideas)
+* [🧠 Ideageneration](https://github.com/bram-ter/blok-tech/wiki/ideas)
 * [Concept](https://github.com/bram-ter/blok-tech/wiki/concept)
 * [Job Stories](https://github.com/bram-ter/blok-tech/wiki/story)
 * [Requirements](https://github.com/bram-ter/blok-tech/wiki/requirements)
