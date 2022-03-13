@@ -7,7 +7,7 @@
 * [🎨 Design & Styling](https://github.com/bram-ter/blok-tech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/bram-ter/blok-tech/wiki/git)
+* [🤖 Version Control](https://github.com/bram-ter/blok-tech/wiki/git)
 * [📄 Text Editor](https://github.com/bram-ter/blok-tech/wiki/editor)
 * [Command Line](https://github.com/bram-ter/blok-tech/wiki/cli)
 * [Coding standards](https://github.com/bram-ter/blok-tech/wiki/standards)
