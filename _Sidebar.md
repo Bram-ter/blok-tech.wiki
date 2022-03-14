@@ -20,7 +20,7 @@
 * [💾 Database](https://github.com/bram-ter/blok-tech/wiki/database)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/bram-ter/blok-tech/wiki/javascript)
+* [🔌 JavaScript](https://github.com/bram-ter/blok-tech/wiki/javascript)
 * [Component](https://github.com/bram-ter/blok-tech/wiki/component)
 
 ## Meta 
