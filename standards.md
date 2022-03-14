@@ -1,4 +1,4 @@
-# Coding Standards
+# 👍 Coding Standards
 
 For this project I tried to use some standards to make my code as clear as possible. 
 
@@ -12,7 +12,7 @@ I always try to avoid using spaces and uppercase in my folder names. If I need a
 
 ## EJS components
 
-With this project I tried to give every page the same `<head>` and `<footer>`. I did this by loading in components into my pages. This made every page clear, and I could easily change my content this way without having to write the same code over and over again.
+With this project I tried to give every page the same `<head>` and `<footer>`. I did this by loading in the same components into my pages, with this I could easily change my content. this way without having to write the same code over and over again.
 
 ## One class per page
 
