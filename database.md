@@ -43,18 +43,19 @@ app.get("/userform", (req, res) => {
 
 ### Express
 
-`res.render` renders the page 
-`req` makes you able to use req and body string
-`res` represents the HTTP response the express app sends
+- `res.render` renders the page.
+- `req` makes you able to use req and body string.
+- `res` represents the HTTP response the express app sends.
 
 ### MongoDB
 
-`db.collection(“db_name”)` this is how you mention the database and say you want something to do with the data from the database
+`db.collection(“db_name”)` this is how you mention the database and say you want something to do with the data from the database.
 
-`db.collection.findOne()` find one thing, like an `ObjectId` from the database
+`db.collection.findOne()` find one thing, like an `ObjectId` from the database.
 
 `db.collection.insertOne()` insert something like an array into the database, I printed the output of my form to the database for instance. 
 
 ## Sources 
 
 [Express explanation](https://www.freecodecamp.org/news/express-explained-with-examples-installation-routing-middleware-and-more)
+[MongoDB documentation](https://docs.mongodb.com/)
