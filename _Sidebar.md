@@ -17,7 +17,7 @@
 
 ## Server-side
 * [🚂 Templating engine](https://github.com/bram-ter/blok-tech/wiki/templating)
-* [Database structure](https://github.com/bram-ter/blok-tech/wiki/database)
+* [💾 Database](https://github.com/bram-ter/blok-tech/wiki/database)
 
 ## Client-side
 * [JavaScript concepts](https://github.com/bram-ter/blok-tech/wiki/javascript)

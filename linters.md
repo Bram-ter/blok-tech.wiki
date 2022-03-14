@@ -21,5 +21,5 @@ As formatter I used Beautify. I have been using Beautify for a couple of years n
 
 ## Sources 
 
-https://stylelint.io/user-guide/get-started
+[stylelint-guide](https://stylelint.io/user-guide/get-started)
 
