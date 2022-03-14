@@ -13,9 +13,10 @@
 * [Coding standards](https://github.com/bram-ter/blok-tech/wiki/standards)
 * [Linters](https://github.com/bram-ter/blok-tech/wiki/linters)
 * [Deployment](https://github.com/bram-ter/blok-tech/wiki/deployment)
+* [🧱 Build tools](https://github.com/bram-ter/blok-tech/wiki/build-tools)
 
 ## Server-side
-* [🧱 Templating engine](https://github.com/bram-ter/blok-tech/wiki/templating)
+* [🚂 Templating engine](https://github.com/bram-ter/blok-tech/wiki/templating)
 * [Database structure](https://github.com/bram-ter/blok-tech/wiki/database)
 
 ## Client-side
