@@ -1,6 +1,6 @@
 # Build Tools
 
-Because I was using a lot of different loose css files, I wanted to use a build tool to make them all into a single compact file. For this I used gulp I have used gulp before at my internship, and have seen some gulp files for projects. This of course has been a long time ago so I forgot how to use it mostly. 
+Because I was using a lot of different loose css files, I wanted to use a build tool to make them all into a single compact file. For this I used gulp, I have very little experience with it because of my internship. This was quite some time ago so I forgot most of it.
 
 To make my Gulpfile work I used the following NPM modules:
 
@@ -14,11 +14,9 @@ const autoprefixer = require('gulp-autoprefixer');
 
 **gulp:** makes you able to use various gulp commands like `gulp.task` into the gulpfile. 
 
-**gulp-concat:** I didn’t really understand what it did at first.
+**gulp-concat:** & **gulp-clean-css:** I asked Robbert about being able to make a minified css file (style.min.css) and he said I could do it with this plugin. In this case it takes all the css files in a directory, and merges them together into an ugly style.min.css file. Which I could use to load in on a live version of my website and reduce loading times significantly. 
 
-**gulp-nodemon:** makes nodemon work with gulp tasks.
-
-**gulp-clean-css:**  I asked Robbert about being able to make a minified css file (style.min.css) and he said I could do it with this plugin.
+**gulp-nodemon:** makes nodemon work with gulp tasks, in my case it didn’t tho :/
 
 **gulp-autoprefixer:** I also added gulp autoprefixer to my project. This made it so that if the css file got minified, it would also add the vendor prefixes so it would be compatible styling in most browsers.
 
