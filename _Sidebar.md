@@ -26,4 +26,4 @@
 ## Meta 
 * [🗣️ Feedback](https://github.com/bram-ter/blok-tech/wiki/feedback)
 * [Progress](https://github.com/bram-ter/blok-tech/wiki/progress)
-* [Resources](https://github.com/bram-ter/blok-tech/wiki/resources)
+* [📚 Resources](https://github.com/bram-ter/blok-tech/wiki/resources)

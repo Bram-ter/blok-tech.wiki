@@ -4,7 +4,7 @@ For this project we were required to work with the command line a lot. In the fi
 
 ## Iterm
 
-At my internship they recommended me to use Iterm instead of the standard terminal. I guess. You can Iterm as a color theme for the terminal. Instead of black and white it’s full of colors and also customizable to how you want it just like VS Code themes.
+At my internship they recommended me to use Iterm instead of the standard terminal. I guess, you can see Iterm as a color theme for the terminal. Instead of black and white it’s full of colors and also customizable to how you want it just like VS Code themes.
 
 For Iterm I used the ohmyzsh made by Robbyrussel
 

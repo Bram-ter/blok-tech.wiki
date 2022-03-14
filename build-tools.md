@@ -1,4 +1,4 @@
-# Build Tools
+# 🧱 Build Tools
 
 Because I was using a lot of different loose css files, I wanted to use a build tool to make them all into a single compact file. For this I used gulp, I have very little experience with it because of my internship. This was quite some time ago so I forgot most of it.
 
