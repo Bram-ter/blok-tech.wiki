@@ -14,6 +14,10 @@ This required a lot of thinking to the point I was very confused on how much ste
 
 That way there is no JavaScript needed to make the filter system work, and is it a progressive enhancement.
 
+## API's
+
+As seen in my sources I did some research on API’s I could use. I asked all around me, so that’s why there are so many API’s that are different, yet do the same thing basically.
+
 ## Sources
 
 - [Leaflet](https://leafletjs.com/SlavaUkraini/index.html)
