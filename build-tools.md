@@ -22,21 +22,19 @@ const autoprefixer = require('gulp-autoprefixer');
 
 **gulp-autoprefixer:** I also added gulp autoprefixer to my project. This made it so that if the css file got minified, it would also add the vendor prefixes so it would be compatible styling in most browsers.
 
-## Converting all the css
-
-The following task is for changing the whole css folder structure into a single compact file. (style.min.css)
+## Watching for changes
 
 ```
-gulp.task('css', () => (
-    gulp.src('./public/styles/*.css')
-    .pipe(autoprefixer())
-    .pipe(concat('style.min.css'))
-    .pipe(cleanCSS({compatibility: 'ie8'}))
-    .pipe(gulp.dest('public/dist'))
+gulp.task('watch', () => (
+    gulp.watch('./public/styles/*.css', gulp.parallel('css')),
+    gulp.watch('server.js', gulp.parallel('js'))
 ))
 ```
+This task is for watching changes on the files. The first line is to target all the css files. I had one problem that I didn’t really know how to fix. 
 
+I wanted to also watch my server.js for changes because with how it was before, my nodemon didn’t update when I would update a js file. I tried changing `gulp.series` to `gulp.parallel` because the stackoverflow thread below told me to, but that did not do anything. So I just decided to leave it for now.
 
 ## Sources
 
+https://stackoverflow.com/questions/54412367/gulp-gulp-nodemon-nodemon-never-starts
 https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix
