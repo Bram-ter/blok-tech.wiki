@@ -24,4 +24,4 @@ The code above is written in html + twig and if you look at it, it looks a lot l
 
 Even though the syntax of Handlebars looks a lot like that of Twig, I chose for EJS. While looking at the different templating engines, that of EJS looked the most interesting to me. I don't really have any further motivation, I just heard that there were more tutorials available for EJS and I think that may come in handy if I ever get stuck. And I also saw Yara struggling with getting Handlebars to work so that was also a motivation to choose EJS over Handlebars.
 
-[My EJS page](./img/ejspage.png)
+![My EJS page](./img/ejspage.png)
