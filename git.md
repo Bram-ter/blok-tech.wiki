@@ -2,7 +2,7 @@
 
 For version control we used Git and GitHub. At my internship I’ve used bitbucket so I’m somewhat known with version control. I did not use it for this project but I have always worked with a development branch and a master branch. Updates to websites in development would be pushed onto that branch, and if the update was approved on the staging environment it could be pushed to live, on the master branch.
 
-Since this project would not be live (on Heroku later maybe) I did not create an additional branch. 
+Since this project was not live immediately I did not bother making another brand other than master. If I had known form the start we were going to put it on Heroku, I would’ve maybe made an additional development branch.
 
 ## Git commands I used a lot
 
