@@ -22,6 +22,20 @@ const autoprefixer = require('gulp-autoprefixer');
 
 **gulp-autoprefixer:** I also added gulp autoprefixer to my project. This made it so that if the css file got minified, it would also add the vendor prefixes so it would be compatible styling in most browsers.
 
+## Converting all the css
+
+The following task is for changing the whole css folder structure into a single compact file. (style.min.css)
+
+```
+gulp.task('css', () => (
+    gulp.src('./public/styles/*.css')
+    .pipe(autoprefixer())
+    .pipe(concat('style.min.css'))
+    .pipe(cleanCSS({compatibility: 'ie8'}))
+    .pipe(gulp.dest('public/dist'))
+))
+```
+
 
 ## Sources
 
