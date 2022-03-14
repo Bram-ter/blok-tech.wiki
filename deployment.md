@@ -1,4 +1,4 @@
-# Deployment
+# 🏁 Deployment
 
 For deployment we could choose out of a couple of hosting platforms. Which of them being Heroku and DigitalOcean. Heroku got recommended by the teachers because that was the most easy one to understand while DigitalOcean was a more difficult and complex hosting platform.
 
