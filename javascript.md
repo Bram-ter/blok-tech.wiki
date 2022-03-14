@@ -6,9 +6,9 @@ This required a lot of thinking to the point I was very confused on how much ste
 
 ![Danny Scribble](./img/danny-scribble.jpg)
 
-`Red` Red would be the API’s loaded by the JavaScript. The map and geolocation getting the data that would be visualized.
+`Red` Red would be the API’s loaded by the JavaScript. The map and geolocation getting the data that would be visualized into a leaflet.js map.
 
-`Blue` Blue would be info the user gave to the database, like longitude and latitude.
+`Blue` Blue would be info the user gave to the database, like longitude and latitude gotten from a google pop-up.
 
 `Green` And last but not least Green. An input field in HTML for when there was no JavaScript left on the page (or disabled). If the geolocation was not able to be gotten the user could fill in his own credentials and filter on users in the database.
 
