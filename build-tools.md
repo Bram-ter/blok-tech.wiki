@@ -32,7 +32,7 @@ gulp.task('watch', () => (
 ```
 This task is for watching changes on the files. The first line is to target all the css files. I had one problem that I didn’t really know how to fix. 
 
-I wanted to also watch my server.js for changes because with how it was before, my nodemon didn’t update when I would update a js file. I tried changing `gulp.series` to `gulp.parallel` because the stackoverflow thread below told me to, but that did not do anything. So I just decided to leave it for now.
+I wanted to also watch my server.js for changes. I tried to implement this but my nodemon didn’t update when I would update a js file. I tried changing `gulp.series` to `gulp.parallel` because the stackoverflow thread in the sources told me to, but that did not do anything. So I just decided to leave it for now.
 
 ## Sources
 
