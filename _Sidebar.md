@@ -11,7 +11,7 @@
 * [📄 Text Editor](https://github.com/bram-ter/blok-tech/wiki/editor)
 * [⌨️ Command Line](https://github.com/bram-ter/blok-tech/wiki/cli)
 * [👍 Coding standards](https://github.com/bram-ter/blok-tech/wiki/standards)
-* [Linters & Formatters](https://github.com/bram-ter/blok-tech/wiki/linters)
+* [📠 Linters & Formatters](https://github.com/bram-ter/blok-tech/wiki/linters)
 * [Deployment](https://github.com/bram-ter/blok-tech/wiki/deployment)
 * [🧱 Build tools](https://github.com/bram-ter/blok-tech/wiki/build-tools)
 
