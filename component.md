@@ -15,7 +15,7 @@ The form page is probably the most important page of the application. In this pa
 
 Next up is the map. The functionality of this map would be seeing if there are people near you that have the same hobby, while also seeing them directly near you.  
 
-The map was loaded in with the [Leaflet](https://leafletjs.com/SlavaUkraini/index.html) API. Of course `your.access.token` needs to be an access token. 
+The map was loaded in with the [Leaflet](https://leafletjs.com/SlavaUkraini/index.html) API. Of course `your.access.token` needs to be an actual access token. 
 
 ```
 var map = L.map('map').setView([52.3724724, 4.9006668], 18);
