@@ -2,4 +2,8 @@
 
 ![Eerste ideeën](./img/appdesign.jpg)
 
-For the design of my app I wanted an accessible style for all ages. That’s why I chose for a blue color. Most successful websites have this color in their corporate identity (bol.com, coolblue.nl).
+For the design of my app I wanted an accessible style for all ages. That’s why I chose for a blue color. Most successful websites have this color in their corporate identity (bol.com, coolblue.nl). I also searched online for a good font combination, and it recommended me Open Sans and Nunito. So I just chose to go with that.
+
+## Sources
+
+[Nunito + Open Sans](https://www.figma.com/google-fonts/nunito-font-pairings/)
