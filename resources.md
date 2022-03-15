@@ -33,7 +33,7 @@
 
 - [zsh theme](https://github.com/ohmyzsh/ohmyzsh)
 
-## Styling and Fonts
+## Design and Fonts
 
 - [Nunito + Open Sans](https://www.figma.com/google-fonts/nunito-font-pairings/)
 - [Icon source](https://thenounproject.com/)
