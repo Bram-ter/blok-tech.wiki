@@ -31,3 +31,4 @@ As seen in my sources I did some research on API’s I could use. I asked all ar
 #### Geolocoding
 - [Geolocation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/getCurrentPosition)
 - [Postionstack](https://positionstack.com/)
+- [Haversine](https://www.npmjs.com/package/haversine)
