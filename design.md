@@ -8,5 +8,5 @@ Since flaticon is now payed, I didn’t have any place to reliably get my icons 
 
 ## Sources
 
-[Nunito + Open Sans](https://www.figma.com/google-fonts/nunito-font-pairings/)
-[Icon source](https://thenounproject.com/)
+- [Nunito + Open Sans](https://www.figma.com/google-fonts/nunito-font-pairings/)
+- [Icon source](https://thenounproject.com/)

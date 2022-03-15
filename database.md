@@ -41,6 +41,10 @@ app.get("/userform", (req, res) => {
 
 ## Some of the syntax I used
 
+### Bodyparser
+
+- `bodyParser = require('body-parser');` requiring it in my server.js made me able to call for things like `req.body` or `req.params`.
+
 ### Express
 
 - `res.render` renders the page.
@@ -57,5 +61,5 @@ app.get("/userform", (req, res) => {
 
 ## Sources 
 
-[Express explanation](https://www.freecodecamp.org/news/express-explained-with-examples-installation-routing-middleware-and-more)
-[MongoDB documentation](https://docs.mongodb.com/)
+- [Express explanation](https://www.freecodecamp.org/news/express-explained-with-examples-installation-routing-middleware-and-more)
+- [MongoDB documentation](https://docs.mongodb.com/)

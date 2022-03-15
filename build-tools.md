@@ -36,5 +36,5 @@ I wanted to also watch my server.js for changes. I tried to implement this but m
 
 ## Sources
 
-[gulp-nodemon](https://stackoverflow.com/questions/54412367/gulp-gulp-nodemon-nodemon-never-starts)
-[vendor-prefixes](https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix)
+- [gulp-nodemon](https://stackoverflow.com/questions/54412367/gulp-gulp-nodemon-nodemon-never-starts)
+- [vendor-prefixes](https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix)
