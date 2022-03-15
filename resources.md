@@ -1,6 +1,6 @@
 # Resources
 
-## API's 
+## API's (Primarily map API's)
 
 - [Leaflet](https://leafletjs.com/SlavaUkraini/index.html)
 - [Country state city API](https://countrystatecity.in/)
