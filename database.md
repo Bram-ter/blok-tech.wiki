@@ -45,6 +45,10 @@ app.get("/userform", (req, res) => {
 
 - `bodyParser = require('body-parser');` requiring it in my server.js made me able to call for things like `req.body` or `req.params`.
 
+### Slug
+
+- `slug = require('slug');` slugifies strings, you can change spaces to `_` for example.
+
 ### Express
 
 - `res.render` renders the page.
