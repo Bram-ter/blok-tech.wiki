@@ -18,7 +18,7 @@ Next up is the map. The functionality of this map would be seeing if there are p
 The map was loaded in with the [Leaflet](https://leafletjs.com/SlavaUkraini/index.html) API. Of course `your.access.token` needs to be an actual access token. 
 
 ```
-var map = L.map('map').setView([52.3724724, 4.9006668], 18);
+const map = L.map('map').setView([52.3724724, 4.9006668], 18);
 
 L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_token=[your.leaflet.access.token]', {
     maxZoom: 18,
