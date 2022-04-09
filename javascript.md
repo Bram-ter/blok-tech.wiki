@@ -65,21 +65,29 @@ So I made this simple form that would make the user give his lon/lat and post th
 </html>
 ```
 
-## API's
+## API's and sources
 
 As seen in my sources I did some research on API’s I could use. I asked all around me, so that’s why there are so many API’s that are different, yet do the same thing basically.
 
-## Sources
-
 #### Get cities
 - [Country state city API](https://countrystatecity.in/)
+I ended up not using this api because I did not need cities in the end, which I at first thought I would need.
 
 #### Maps
 - [Leaflet](https://leafletjs.com/SlavaUkraini/index.html)
+Leaflet was the map api i ended up using. It quite easy to use and doenst require a lot of code.
+
 - [D3](http://bl.ocks.org/phil-pedruco/7745589)
+This map api was the map Sjoerd recommended to me at a feedback session. It's a complicated map api with a lot of possibilities. So I thought it was a bit to much for my level, and decided to just pick leaflet because it was easier.
+
 - [Mapbox](https://www.mapbox.com/)
+I ended up not doing much with mapbox, I only used it to get an api key for my leaflet map.
 
 #### Geolocoding
 - [Geolocation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/getCurrentPosition)
+
 - [Postionstack](https://positionstack.com/)
+Positionstack got recommended to me by Victor, the studentassistent. Since I already made use of geolocation I decided to not look further into it.
+
 - [Haversine](https://www.npmjs.com/package/haversine)
+I heard Sybren and Laiba talk about this and looked if I could implement this, but in the end I did not do anything with it.
