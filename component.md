@@ -29,3 +29,51 @@ L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_toke
 }).addTo(map);
 ```
 
+## Hobby map without JavaScript
+
+Without this map I would need a form that would accomplish the same thing as the map for my progressive enhancement. The only downside to it would be that it was not so user friendly because not every user knows it’s longitude and latitude out of his head.
+
+```html
+<form action="/searchresults" id="latlonform" method="post">
+    <fieldset>
+        <legend>Fill in your latitude and longitude</legend>
+
+        <label for="name">Your name</label>
+        <input type="text" name="name" required>
+        <label for="lat">Latitude</label>
+        <input type="number" step="any" name="lat" required>
+        <label for="lon">Longitude</label>
+        <input type="number" step="any" name="lon" required>
+
+        <input type="submit" value="Submit">
+    </fieldset>
+</form>
+```
+So I made this simple form that would make the user give his lon/lat and post that to it's own database collection. I also made it so that this form only gets loaded when JavaScript is disabled for the user with a `<noscript>` tag as seen in the code below.
+
+```ejs
+<%- include ("./partials/head.ejs") %>
+<body class="hobbymap">
+    <%- include ("./partials/header.ejs") %>
+    <main>
+        <div id="hobbyMap" class="wrapper">
+            <h1>Hobby map</h1>
+            <div id="map"></div>
+        </div>
+        <noscript>
+            <style>
+                #hobbyMap {
+                    display: none;
+                }
+            </style>
+            <%- include ("./partials/latlonform.ejs") %>
+        </noscript>
+    </main>
+    <script>
+        var lonlat = '<% people.forEach(function(item){ %> [<%= item.lon %>, <%= item.lat %>],<% }) %>';
+    </script>
+    <%- include ("./partials/footer.ejs") %>
+    <%- include ("./partials/map-scripts.ejs") %>
+</body>
+</html>
+```
