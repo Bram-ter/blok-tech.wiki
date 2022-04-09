@@ -20,7 +20,7 @@ That way there is no JavaScript needed to make the filter system work, and is it
 
 Without the map I would need a form that would accomplish the same thing as the map for my progressive enhancement. The only downside to it would be that it was not so user friendly because not every user knows it’s longitude and latitude out of his head.
 
-```
+```html
 <form action="/searchresults" id="latlonform" method="post">
     <fieldset>
         <legend>Fill in your latitude and longitude</legend>
@@ -38,7 +38,7 @@ Without the map I would need a form that would accomplish the same thing as the 
 ```
 So I made this simple form that would make the user give his lon/lat and post that to it's own database collection. I also made it so that this form only gets loaded when JavaScript is disabled for the user with a `<noscript>` tag as seen in the code below.
 
-```
+```ejs
 <%- include ("./partials/head.ejs") %>
 <body class="hobbymap">
     <%- include ("./partials/header.ejs") %>
