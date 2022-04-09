@@ -1,5 +1,7 @@
 # 🔌 Javascript 
 
+## Concepting
+
 For my JavaScript feature I spend a lot of time thinking how I was gonna realize my progressive enhancement. I had a map API in mind that would get the location of the user and that of more users in the database. And then if the user would visit the map page, a filter would get the person that is the most close by, and has the same hobby as the user. 
 
 This required a lot of thinking to the point I was very confused on how much steps I needed to take. In week 2-3 I asked Danny for help on how to make my feature. He made a scribble on the whiteboard which really helped me get my idea straight.
@@ -13,6 +15,55 @@ This required a lot of thinking to the point I was very confused on how much ste
 `Green` And last but not least Green. An input field in HTML for when there was no JavaScript left on the page (or disabled). If the geolocation was not able to be gotten the user could fill in his own credentials and filter on users in the database.
 
 That way there is no JavaScript needed to make the filter system work, and is it a progressive enhancement.
+
+## Code
+
+Without the map I would need a form that would accomplish the same thing as the map for my progressive enhancement. The only downside to it would be that it was not so user friendly because not every user knows it’s longitude and latitude out of his head.
+
+```
+<form action="/searchresults" id="latlonform" method="post">
+    <fieldset>
+        <legend>Fill in your latitude and longitude</legend>
+
+        <label for="name">Your name</label>
+        <input type="text" name="name" required>
+        <label for="lat">Latitude</label>
+        <input type="number" step="any" name="lat" required>
+        <label for="lon">Longitude</label>
+        <input type="number" step="any" name="lon" required>
+
+        <input type="submit" value="Submit">
+    </fieldset>
+</form>
+```
+So I made this simple form that would make the user give his lon/lat and post that to it's own database collection. I also made it so that this form only gets loaded when JavaScript is disabled for the user with `<noscript>` as seen in the code below.
+
+```
+<%- include ("./partials/head.ejs") %>
+<body class="hobbymap">
+    <%- include ("./partials/header.ejs") %>
+    <main>
+        <div id="hobbyMap" class="wrapper">
+            <h1>Hobby map</h1>
+            <div id="map"></div>
+        </div>
+        <noscript>
+            <style>
+                #hobbyMap {
+                    display: none;
+                }
+            </style>
+            <%- include ("./partials/latlonform.ejs") %>
+        </noscript>
+    </main>
+    <script>
+        var lonlat = '<% people.forEach(function(item){ %> [<%= item.lon %>, <%= item.lat %>],<% }) %>';
+    </script>
+    <%- include ("./partials/footer.ejs") %>
+    <%- include ("./partials/map-scripts.ejs") %>
+</body>
+</html>
+```
 
 ## API's
 

@@ -3,18 +3,18 @@
 For this project we had to use a combination of a templating engine and HTML code to create the frontend of our app. Since we used Express for the backend, the teachers recommended the use of an templating engine that could work together with Express. They recommended us 3 templating engines.
 
 **EJS**
-[EJS](https://ejs.co/#install)
+- [EJS](https://ejs.co/#install)
 
 **Handlebars**
-[Handlebars](https://handlebarsjs.com/guide/)
+- [Handlebars](https://handlebarsjs.com/guide/)
 
 **Pug**
-[Pug](https://pugjs.org/api/getting-started.html)
+- [Pug](https://pugjs.org/api/getting-started.html)
 
 At my internship I have used templating engines before. Because they had an own Wordpress theme there, we also used a templating engine called Twig.
 
 **Twig**
-[Twig](https://twig.symfony.com/)
+- [Twig](https://twig.symfony.com/)
 
 ```
 <link rel="icon" href="{{ site.theme.link }}/assets/icons/favicon.ico" type="image/x-icon">
