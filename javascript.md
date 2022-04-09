@@ -20,7 +20,7 @@ That way there is no JavaScript needed to make the filter system work, and is it
 
 Without the map I would need a form that would accomplish the same thing as the map for my progressive enhancement. The only downside to it would be that it was not so user friendly because not every user knows it’s longitude and latitude out of his head.
 
-```
+```html
 <form action="/searchresults" id="latlonform" method="post">
     <fieldset>
         <legend>Fill in your latitude and longitude</legend>
