@@ -18,6 +18,85 @@ That way there is no JavaScript needed to make the filter system work, and is it
 
 ## The code
 
+For the code, I made two JavaScript files. A file for my form validation, and a file for the Geolocation + Leaflet map.
+
+### Name field validation
+
+```js
+// Name field validation
+const inpObj = document.querySelector('input[name="name"]');
+inpObj.addEventListener('keyup', showWarning);
+
+function showWarning() {
+    let nameField = inpObj.value;
+    const chars = /^[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]*$/;
+
+    if (nameField.match(chars)) {
+        document.getElementById('warning').innerText = 'Username cannot contain special characters';
+        document.getElementById('warning').style.display = 'block';
+    }
+    else {
+        document.getElementById('warning').innerText = '';
+        document.getElementById('warning').style.display = 'none';
+    }
+}
+```
+
+### Geolocation and Leaflet map
+
+```js
+/* Create two input elements */
+const latitudeField = document.querySelector('input[name="lat"]', 'label[for="lat"]');
+const longitudeField = document.querySelector('input[name="lon"]', 'label[for="lon"]');
+const latLabel = document.querySelector('label[for="lat"]');
+const lonLabel = document.querySelector('label[for="lon"]');
+
+/* Init geolocation */
+navigator.geolocation.getCurrentPosition(function(location) {
+  const myLocation = new L.LatLng(location.coords.latitude, location.coords.longitude);
+  
+  const lat = location.coords.latitude;
+  const lon = location.coords.longitude;
+
+  /* fill input value with lat and lon */
+  if (document.body.classList.contains('formpage')) {
+  latitudeField.value = lon;
+  longitudeField.value = lat;
+  }
+
+  /* Check if page contains the class .hobbymap */
+  if (document.body.classList.contains('hobbymap')) {
+
+     /* Init leaflet map with the lat lon of the user */
+    const map = L.map('map').setView(myLocation, 13)
+    L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_token=pk.eyJ1IjoiYnJhbXRlciIsImEiOiJjbDBqb3hraXowY2l0M2NxdDdtbHl1Y2hlIn0.PWAp8l3jQZhXJYMrG-_v2Q', {
+    maxZoom: 18,
+    id: 'mapbox/streets-v11',
+    tileSize: 512,
+    zoomOffset: -1,
+    accessToken: 'pk.eyJ1IjoiYnJhbXRlciIsImEiOiJjbDBqb3hraXowY2l0M2NxdDdtbHl1Y2hlIn0.PWAp8l3jQZhXJYMrG-_v2Q'
+    }).addTo(map);
+
+    /* Set marker at user location */
+    const marker = L.marker(myLocation).addTo(map);
+  }
+});
+
+/* Check if page contains the class .formpage */
+if (document.body.classList.contains('formpage')) {
+
+  /* Set attributes of latitude field */
+  latitudeField.setAttribute('type', 'hidden');
+  latitudeField.setAttribute('name', 'lon');
+  /* Set attribute of longitude field */
+  longitudeField.setAttribute('type', 'hidden');
+  longitudeField.setAttribute('name', 'lat');
+
+  latLabel.style.display = 'none';
+  lonLabel.style.display = 'none';
+}
+```
+
 ## API's and sources
 
 As seen in my sources I did some research on API’s I could use. I asked all around me, so that’s why there are so many API’s that are different, yet do the same thing basically.
