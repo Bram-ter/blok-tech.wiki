@@ -85,6 +85,7 @@ I ended up not doing much with mapbox, I only used it to get an api key for my l
 
 #### Geolocoding
 - [Geolocation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/getCurrentPosition)
+I used geolocation to get the lon and lat of the person using the app.
 
 - [Postionstack](https://positionstack.com/)
 Positionstack got recommended to me by Victor, the studentassistent. Since I already made use of geolocation I decided to not look further into it.
