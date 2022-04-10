@@ -41,7 +41,7 @@ function showWarning() {
     }
 }
 ```
-With this code I added validation to my form so that the user cant put special characters into the name field. I firstly specified the input field with a queryselector. Below that I added a line that would make sure that when the user would fill in his name with his keyboard a function would be fired. That function would look at the inputted characters, and check if one of the characters inside the `chars` variable is present in the input. If a character form the string is present, fill in the html element with the `#warning` id with content and give it a `display:block` so it shows.
+With this code I added validation to my form so that the user cant put special characters into the name field. I firstly specified the input field with a queryselector. Below that I added a line that would make sure that when the user would fill in his name with his keyboard a function would be fired. That function would look at the inputted characters, and check if one of the characters inside the `chars` variable is present in the input. If a character form the string is present, fill in the html element with the `#warning` id with content and give it a `display:block` so it shows. And otherwise do the opposite and remove the content again and make it hidden.
 
 ### Geolocation and Leaflet map
 
