@@ -95,23 +95,8 @@ navigator.geolocation.getCurrentPosition(function(location) {
     }
   }
 });
-
-/* Check if page contains the class .formpage */
-if (document.body.classList.contains('formpage')) {
-
-  /* Set attributes of latitude field */
-  latitudeField.setAttribute('type', 'hidden');
-  latitudeField.setAttribute('name', 'lon');
-  /* Set attribute of longitude field */
-  longitudeField.setAttribute('type', 'hidden');
-  longitudeField.setAttribute('name', 'lat');
-
-  /* Set display of labels to none */
-  latLabel.style.display = 'none';
-  lonLabel.style.display = 'none';
-}
 ```
-For the following code I wanted to load a map with markers of users in the database. I first required all the inputs and labels of the lon and lat fields as global variables. After that I iniatiated the geolocation function where I put in things like the map and markers.
+For the following code I wanted to load a map with markers of users in the database. I first required all the inputs and labels of the lon and lat fields as global variables. After that I iniatiated the geolocation function where I put in things like the map and markers. 
 
 ## API's and sources
 
